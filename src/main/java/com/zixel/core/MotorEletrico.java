@@ -2,8 +2,6 @@ package com.zixel.core;
 
     public class MotorEletrico implements MotorControlavel{
     private int velocidade = 0;
-    private static final int VELOCIDADE_MAXIMA = 100;
-    private static final int VELOCIDADE_MINIMA = -100;
 
     @Override
     public void definirVelocidade(int velocidade){
